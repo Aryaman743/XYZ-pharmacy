@@ -1,0 +1,22 @@
+<div class="container">
+  <div class="card" *ngIf="productDetail">
+    <!-- code here to display the full details of the specific product as card -->
+
+    <img src="assets/images/tablet1.jfif" alt="{{ productDetail.name }}" class="card-img-top">
+    <div class="card-body">
+      <h3 class="card-title"><h1>{{ productDetail.name }}</h1></h3>
+      <p class="card-text"><strong>Use:</strong> {{ productDetail.use }}</p>
+    <!-- <p class="card-text"><strong>Description:</strong> {{ product.description }}</p>-->
+     <!-- <p class="card-text"><strong>Manufacturer:</strong> {{ product.manufacturer }}</p>-->
+     <!-- <p class="card-text"><strong>Price:</strong> ₹{{ product.price }}</p>-->
+      <p class="card-text"><strong>SaltComposition:</strong>{{productDetail.saltComposition}}</p>
+      <p class="card-text"><strong>About:</strong>{{productDetail.about}}</p>
+      <p class="card-text"><strong>SideEffects:</strong>{{productDetail.sideEffects}}</p>
+    </div>
+
+  </div>
+  
+</div>
+<div class="card-header">
+  <p class="card-footer"><strong>Note:</strong>consume as prescribed by physician</p>
+</div>

@@ -1,0 +1,75 @@
+nav{
+    background-color: teal;
+    padding: 10px;
+}
+.navbar{
+    border: 0px;
+    border-radius: 0px;
+    background-color: teal;
+    
+}
+.navLinkAlign{
+    padding-left: 300px;
+}
+li{
+        padding-right: 120px;
+}
+.navtext{
+    color: white;
+
+    
+}
+.navStyle{
+    margin-left:150px ;
+    
+}
+.navbar-brand,.nav-link{
+    color: white;
+    display: inline-flex;
+    width: 200px;
+    text-decoration: none;
+
+
+}
+.navbar-brand:hover{
+  color: red;
+  
+  
+  display: inline-block;
+  transition: 0.5 ease;
+  text-decoration: none;
+  cursor: pointer;
+  
+  
+  
+}
+/*
+.info-sections {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin: 40px 0;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  padding: 24px 32px;
+  max-width: 350px;
+  min-width: 250px;
+  flex: 1 1 300px;
+  background-color: aqua;
+}
+
+.info-card h2 {
+  color: teal;
+  margin-bottom: 12px;
+}
+
+.info-card ul {
+  padding-left: 18px;
+}
+
+*/

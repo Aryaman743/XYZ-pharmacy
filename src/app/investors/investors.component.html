@@ -1,0 +1,69 @@
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+    integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+<div class="grid-container">
+    <div class="r1">
+        <div class="display-4"><h1>Quater Details</h1></div>
+        <br>
+        <div class="qd">
+            Quarter Details available of:
+            <span class="badge">Q3 2018</span> &nbsp;
+            <span class="badge">Q4 2018</span> &nbsp;
+            <span class="badge">Q1 2019</span> &nbsp;
+            <span class="badge">Q2 2019</span> &nbsp;
+            <span class="badge">Q3 2019</span> &nbsp;
+            <span class="badge">Q4 2019</span> &nbsp;
+            <span class="badge">Q1 2020</span>
+        </div>
+
+        <!-- implement a reactive form that have two input fields and a button to collect the quater and financial year detail
+        <form>    </form> -->
+        
+        <form [formGroup]="quaterForm" (ngSubmit)="getQDetails()">
+            <label for="quater">Quater:</label>
+            <input id="quater" formControlName="quater" placeholder="Enter quater number">
+            <label for="fyear">Financial Year:</label>
+            <input id="fyear" formControlName="fyear" placeholder="Enter the financial year">
+            <button type="submit">GetDetails</button>
+        </form>
+        
+    </div>
+    <!-- implement a table to show the details of the quater selected if the quater detail is available -->
+   <!--  <div *ngIf="showTable && selectedQDetails">
+        
+  <h3>Quarter Details for {{ selectedQDetails.quater }}</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Quater</th>
+          <th>Sales</th>
+          <th>Other Income</th>
+          <th>Gross Profit</th>
+          <th>Depreciation</th>
+          <th>Interest</th>
+          <th>Tax</th>
+          <th>Net Profit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          
+          <td>{{selectedQDetails.quater}}</td>
+          <td>{{selectedQDetails.sales }}</td>
+          <td>{{ selectedQDetails.otherIncome }}</td>
+          <td>{{selectedQDetails.grossProfit }}</td>
+          <td>{{selectedQDetails.Depreciation }}</td>
+          <td>{{ selectedQDetails.Interest }}</td>
+          <td>{{ selectedQDetails.Tax }}</td>
+          <td>{{ selectedQDetails.netProfit }}</td>
+        -->
+          
+      <!--  </tr>
+      </tbody>
+    </table>
+  -->
+  
+     </div>
+    <div *ngIf="showError" class="error">
+        <h4><span class="fas fa-cat"></span> {{errorMessage}}</h4>
+    </div>
+
